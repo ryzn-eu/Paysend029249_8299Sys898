@@ -11,21 +11,61 @@ main,footer{width:87%;margin:65px auto 110px}h2{font-size:clamp(40px,5vw,85px);m
 section{margin-top:76px}summary{cursor:pointer;padding:23px 0;border-top:1px solid #b5c5ce;font-size:22px}details p{max-width:680px}details a,footer a:hover,.links a:hover{color:#006fc6}.row{flex-wrap:wrap}footer{border-top:1px solid #bdc9d3;padding-top:24px;font-size:14px}
 @media(max-width:850px){.links{display:none}nav img{width:155px}header{margin:0 3%;padding:50px 6% 25px;min-height:630px}h1{font-size:clamp(42px,10.8vw,68px)}.grid{grid-template-columns:1fr}.grid a{min-height:245px}.base small{display:none}main{margin-top:45px}.row{gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img{transition:none}}
+
+header{min-height:clamp(530px,68svh,840px);padding-top:4.5%}.shortcut{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 38px}.shortcut .go{margin:0}.shortcut button{border:1px solid #fff9;border-radius:48px;color:white;padding:13px 20px;background:#102d4860}.shortcut button:hover{background:#124a77}
+.desk{width:87%;margin:24px auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.desk a{border-bottom:1px solid #b1c1cf;padding:12px 0 25px}.desk b{display:flex;justify-content:space-between;font-size:21px;letter-spacing:-.03em}.desk b:after{content:'→';color:#1061af}.desk span{display:block;color:#465b71;margin-top:8px;font-size:15px}.desk a:hover{border-color:#126bb1;color:#126bb1}
+.grid span{display:block;line-height:1.2}.grid em{display:block;font:15px/1.5 system-ui;letter-spacing:0;margin-top:12px;color:#f2f6ff}.grid a:before{background:linear-gradient(transparent 8%,#021328e8 90%)}
+#mercati{background:#082645;color:white;border-radius:24px;padding:clamp(24px,5vw,70px)}#mercati h2{margin-bottom:26px}.regions{display:flex;flex-wrap:wrap;gap:8px}.regions button{border:1px solid #7391ae;border-radius:24px;padding:10px 18px;font-size:15px}.regions [aria-pressed=true]{background:#e5f4ff;color:#092644}
+#market{display:grid;grid-template-columns:1fr 1fr;gap:25px;border-top:1px solid #44627c;margin-top:23px;padding-top:24px}#market h3{margin:0;font-size:32px;letter-spacing:-.04em}#market p{margin:0 0 18px;max-width:530px}#market a{color:#8fdbff;font-weight:650}#time{font-size:20px;letter-spacing:.03em;font-variant-numeric:tabular-nums;color:#afdefd}
+#collabora{background:#e4edf5;border-radius:24px;padding:clamp(24px,4vw,60px)}#collabora p{max-width:650px;margin-bottom:26px}#collabora h2{margin-bottom:18px}
+@media(max-width:740px){.desk,#market{grid-template-columns:1fr;gap:12px}.desk a{padding:9px 0 16px}.desk span{margin-top:4px}header{padding-top:38px;min-height:540px}.shortcut{gap:8px}.shortcut button,.shortcut .go{padding:11px 15px;font-size:14px}.regions button{padding:9px 13px}section{margin-top:48px}}
+@media(max-width:740px){header:after{background:linear-gradient(90deg,#021325e6,#02132575),linear-gradient(0deg,#021325bd,transparent)}}
 </style></head>
-<body><nav><a href="./"><img src="18C8FB52-5C10-4353-816A-8F05575A14DD.png" alt="S. Brotto Holding"></a><div class="links"><a href="#ecosistema-1">Società</a><a href="#governance">Il gruppo</a><a href="gruppo.html#investitori">Investitori ↗</a></div><button data-portal>Accedi</button></nav>
-<header><img id="photo" src="tower.jpg" fetchpriority="high" alt=""><div aria-live="polite"><small class="tag" id="tag">S. Brotto Holding</small><h1>Un gruppo.<br><em>Più orizzonti.</em></h1><p id="desc">Dalle reti di comunicazione al software, scopri le società e le persone che lavorano insieme nel gruppo Horizon.</p><a class="go" id="go" href="#ecosistema-1">Esplora il gruppo　↘</a></div>
-<div class="base"><span id="counter">01　/　03</span><small id="caption">Gruppo e partecipazioni</small><div class="controls"><button aria-label="Precedente" id="prev">←</button><button aria-label="Successiva" id="next">→</button></div></div></header>
-<main><section id="ecosistema-1"><small class="tag">Partecipazioni</small><h2>Le società del gruppo</h2><div class="grid">
-<a href="https://sb-horizon.eu/"><img src="office.jpg" loading="lazy" alt=""><span>S.B. Global Horizon ↗</span></a>
-<a href="gruppo.html#ecosistema-2"><img src="earth.jpg" loading="lazy" alt=""><span>S.O.O.H. ↗</span></a>
-<a href="gruppo.html#ecosistema-3"><img src="chip.jpg" loading="lazy" alt=""><span>Horizon FiberCorp ↗</span></a></div></section>
+<body><nav><a href="./"><img src="18C8FB52-5C10-4353-816A-8F05575A14DD.png" alt="S. Brotto Holding"></a><div class="links"><a href="#ecosistema-1">Società</a><a href="#governance">Il gruppo</a><a href="gruppo.html#investitori">Investitori →</a></div><button data-portal>Accedi</button></nav>
+<header><img id="photo" src="tower.jpg" fetchpriority="high" alt=""><div aria-live="polite"><small class="tag" id="tag">S. Brotto Holding</small><h1>Un gruppo.<br><em>Più orizzonti.</em></h1><p id="desc">S. Brotto Holding coordina le società Horizon che si occupano di reti, tecnologie spaziali e software.</p><div class="shortcut"><a class="go" id="go" href="#ecosistema-1">Esplora il gruppo ↓</a><button data-portal data-topic="Partnership">Proponi un progetto →</button></div></div>
+<div class="base"><span id="counter">01 / 03</span><small id="caption">Gruppo e partecipazioni</small><div class="controls"><button aria-label="Precedente" id="prev">←</button><button aria-label="Successiva" id="next">→</button></div></div></header>
+<div class="desk">
+<a href="#mercati"><b>Sedi e mercati</b><span>Trova il portale per Italia, Stati Uniti e resto del mondo.</span></a>
+<a href="gruppo.html#investitori"><b>Investitori</b><span>Strategia finanziaria, mercati dei capitali e controllo di gruppo.</span></a>
+<a href="gruppo.html#academy"><b>Formazione e carriere</b><span>Scopri l’Executive Academy e i percorsi per i talenti Horizon.</span></a>
+</div><main><section id="ecosistema-1"><small class="tag">Partecipazioni</small><h2>Le società del gruppo</h2><div class="grid">
+<a href="https://sb-horizon.eu/"><img src="office.jpg" loading="lazy" alt=""><span>S.B. Global Horizon →<em>Coordina le attività operative e i servizi digitali del gruppo.</em></span></a>
+<a href="gruppo.html#ecosistema-2"><img src="earth.jpg" loading="lazy" alt=""><span>S.O.O.H. →<em>Esplora le iniziative dedicate alle infrastrutture orbitali.</em></span></a>
+<a href="gruppo.html#ecosistema-3"><img src="chip.jpg" loading="lazy" alt=""><span>Horizon FiberCorp →<em>Reti in fibra ottica e collegamenti per le telecomunicazioni.</em></span></a></div></section>
+<section id="mercati"><small class="tag">Presenza internazionale</small><h2>Trova il tuo mercato</h2>
+<div class="regions" role="group" aria-label="Mercato"><button aria-pressed="true">Italia</button><button aria-pressed="false">Stati Uniti</button><button aria-pressed="false">Internazionale</button></div>
+<div id="market" aria-live="polite"><div><h3>Horizon Italia</h3><span id="time"></span></div><div><p>Servizi per privati e imprese, catalogo delle offerte e assistenza per il mercato italiano.</p><a href="https://sb-horizon.it/">Visita SB-Horizon.it →</a></div></div></section>
 <section id="governance"><small class="tag">Dentro la holding</small><h2>Come lavoriamo</h2>
-<details open><summary>Strategia e governance</summary><p>La holding definisce gli obiettivi comuni e coordina le società operative. Ogni divisione segue il proprio settore, dalla ricerca allo sviluppo dei servizi.</p><a href="gruppo.html#governance">Consulta il profilo societario ↗</a></details>
-<details><summary>Sedi e mercati</summary><p>La sede centrale è a Stănești, in Romania. Scegli il portale dedicato al tuo mercato.</p><p class="row"><a href="https://sb-horizon.it/">Italia ↗</a><a href="https://wd-globalhorizon.com/">Stati Uniti ↗</a><a href="https://sb-horizon.eu/">Internazionale ↗</a></p></details>
-<details><summary>Proponi una collaborazione</summary><p>Entra con il tuo account Horizon e scegli Partnership. Puoi seguire la risposta del gruppo nella stessa area.</p><button class="go" data-portal>Accedi</button></details></section></main>
-<footer class="row">© S. Brotto Holding S.A.<a href="gruppo.html#legal">Informazioni societarie</a><a href="https://infohorizon.it/">InfoHorizon ↗</a></footer>
+<details open><summary>Strategia e governance</summary><p>La holding definisce gli obiettivi comuni e coordina le società operative. Ogni divisione segue il proprio settore, dalla ricerca allo sviluppo dei servizi.</p><a href="gruppo.html#governance">Consulta il profilo societario →</a></details>
+<details><summary>Sedi e mercati</summary><p>La sede centrale è a Stănești, in Romania. Scegli il portale dedicato al tuo mercato.</p><p class="row"><a href="https://sb-horizon.it/">Italia →</a><a href="https://wd-globalhorizon.com/">Stati Uniti →</a><a href="https://sb-horizon.eu/">Internazionale →</a></p></details>
+<details><summary>Proponi una collaborazione</summary><p>Entra con il tuo account Horizon e scegli Partnership. Puoi seguire la risposta del gruppo nella stessa area.</p><button class="go" data-portal>Accedi</button></details></section>
+<section id="collabora"><small class="tag">Partnership</small><h2>Hai un progetto per il gruppo?</h2><p>Indica la società a cui ti rivolgi, il mercato e il risultato che vuoi ottenere. Invia la proposta con Horizon ID e segui le risposte nella tua area personale.</p><button class="go" data-portal data-topic="Partnership">Invia una proposta →</button></section>
+</main>
+<footer class="row">© S. Brotto Holding S.A.<a href="gruppo.html#legal">Informazioni societarie</a><a href="https://infohorizon.it/">InfoHorizon →</a></footer>
 <script>
 const $=s=>document.querySelector(s)
+const markets=[
+ ['Horizon Italia','Roma','Europe/Rome','sb-horizon.it',$('#market p').textContent],
+ ['Horizon USA','New York','America/New_York','wd-globalhorizon.com','Sedi digitali a Park Avenue, New York, Chicago, Austin e San Francisco. Il portale è disponibile solo da indirizzi IP statunitensi. Gli uffici non ricevono posta o visite.'],
+ ['Horizon Global','Stănești','Europe/Bucharest','sb-horizon.eu','La sede centrale del gruppo si trova a Stănești, nel distretto di Giurgiu, Romania. Per le divisioni e i servizi fuori dagli Stati Uniti consulta il portale internazionale.']
+]
+let market=0
+function clock(){
+ const [,city,timeZone]=markets[market]
+ $('#time').textContent=city+' · '+new Intl.DateTimeFormat('it-IT',{timeZone,hour:'2-digit',minute:'2-digit'}).format(new Date())
+}
+clock();setInterval(clock,30000)
+const regions=document.querySelectorAll('.regions button')
+regions.forEach((b,j)=>b.onclick=()=>{
+ market=j
+ regions.forEach((el,k)=>el.setAttribute('aria-pressed',String(j===k)))
+ const [title,,,domain,description]=markets[j]
+ $('#market h3').textContent=title
+ $('#market p').textContent=description
+ $('#market a').href='https://'+domain+'/'
+ $('#market a').textContent='Visita '+domain+' →'
+ clock()
+})
 const slides=[
  ['tower','S. Brotto Holding','Un gruppo.','Più orizzonti.',$('#desc').textContent,'Esplora il gruppo','#ecosistema-1','Gruppo e partecipazioni'],
  ['earth','Horizon FiberCorp','Connessioni','oltre i confini.','Esplora i progetti di rete del gruppo e il ruolo della fibra nelle comunicazioni internazionali.','Scopri le reti','gruppo.html#ecosistema-3','Telecomunicazioni'],
@@ -36,9 +76,9 @@ function show(step){
  i=(i+step+slides.length)%slides.length
  const [pic,tag,title,sub,desc,cta,url,caption]=slides[i]
  $('#photo').src=pic+'.jpg';$('#tag').textContent=tag;$('h1').innerHTML=title+'<br><em>'+sub+'</em>'
- $('#desc').textContent=desc;$('#go').textContent=cta+'　↘';$('#go').href=url;$('#caption').textContent=caption;$('#counter').textContent='0'+(i+1)+'　/　03'
+ $('#desc').textContent=desc;$('#go').textContent=cta+' ↓';$('#go').href=url;$('#caption').textContent=caption;$('#counter').textContent='0'+(i+1)+' / 03'
 }
 $('#next').onclick=()=>show(1);$('#prev').onclick=()=>show(-1)
 $('header').onkeydown=e=>{if(e.key==='ArrowRight')show(1);if(e.key==='ArrowLeft')show(-1)}
 if(/^#(amministrazione|ecosistema-[23]|headquarter|tecnologia|quantistica|investitori|sicurezza|esg|legal|academy|affari|visione)$/.test(location.hash))location.replace('gruppo.html'+location.hash)
-</script><script type="module" src="./portal.js"></script></body></html>
+</script><script type="module" src="./portal.js?v=group2"></script></body></html>

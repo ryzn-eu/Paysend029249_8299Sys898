@@ -176,13 +176,13 @@ function openPortal(choice=services[site][3]){
 }
 async function start(){
  $('h2').textContent=services[site][0]
- document.querySelectorAll('[data-portal]').forEach(b=>b.onclick=()=>openPortal())
+ document.querySelectorAll('[data-portal]').forEach(b=>b.onclick=()=>openPortal(b.dataset.topic||undefined))
  const base='https://www.gstatic.com/firebasejs/10.5.0/'
  const [app,sdk]=await Promise.all([import(base+'firebase-app.js'),import(base+'firebase-auth.js')])
  api=sdk
  auth=sdk.getAuth(app.getApps().length?app.getApp():app.initializeApp({apiKey:'AIzaSyBJjhL9-d-2QMKDYviV7KfYhUOHWDAoasU',authDomain:'horizongls.firebaseapp.com',projectId:'horizongls'}))
  sdk.onAuthStateChanged(auth,user=>{
-  document.querySelectorAll('[data-portal]').forEach(b=>b.textContent=user?'Area personale':'Accedi')
+  document.querySelectorAll('[data-portal]:not([data-topic])').forEach(b=>b.textContent=user?'Area personale':'Accedi')
   if(dialog.open)render()
   else{generation++;section.replaceChildren()}
  })
