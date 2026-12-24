@@ -285,7 +285,7 @@ html{scroll-padding-top:68px;overflow-wrap:anywhere}#menu{display:none}.hero-mai
             <a href="#inizio" class="nav-logo">
                 <img src="./18C8FB52-5C10-4353-816A-8F05575A14DD.png" alt="S. Brotto Holding Logo">
             </a>
-            <button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button><div class="nav-links" id="links">
+            <button type="button" data-portal style="cursor:pointer;border:none;background:#105467;color:white;border-radius:20px;padding:9px 14px;font:600 14px system-ui;white-space:nowrap">Accedi</button><button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button><div class="nav-links" id="links">
                 <a href="#governance">Governance</a>
                 <a href="#amministrazione">Amministrazione</a>
                 <a href="#ecosistema-1">Le Controllate</a>
@@ -602,5 +602,6 @@ const btn=document.getElementById('menu'),links=document.getElementById('links')
 function show(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',String(open))}
 btn.onclick=()=>show(!links.classList.contains('open'));links.onclick=()=>show(false);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')show(false)});
-</script></body>
+</script><script type="module" src="./portal.js"></script>
+</body>
 </html>
